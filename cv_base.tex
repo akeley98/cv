@@ -26,12 +26,21 @@
 \fi
 \ifdefined\CV
 \myTitle{Work History}
+\fi
 
 \mySub{MIT CSAIL -- September 2024 - Present -- PhD Student}
-
-  New PhD student advised by \webText{https://people.csail.mit.edu/jrk}{Jonathan Ragan-Kelley}
-
-\fi
+\begin{itemize}
+  \item Designed and implemented Exo-GPU,
+    a rewrite-based user-schedulable language supporting imperative CUDA tensor core programming
+    and user-specified parallelization and synchronization.
+  \item Code generation and synchronization checking of H100 TMA and \lighttt{wgmma} instructions, A100 \lighttt{mma} and \lighttt{cp.async} instructions.
+\end{itemize}
+\filbreak
+\mySub{Adobe Inc. -- May - August 2026 -- University Intern (Research Scientist/Engineer)}
+\begin{itemize}
+  \item Author skills and run experiments on LLM-based Halide scheduling
+\end{itemize}
+\filbreak
 
 \mySub{Nvidia Corporation -- October 2020 - June 2024 -- Developer Technology Engineer (IC3)}
 \begin{enumerate}
@@ -57,7 +66,13 @@
   technology: DMM, \lighttt{GL\_NV\_path\_rendering}.
 \end{enumerate}
 \filbreak
-\mySub{Sholari LLC -- July - September 2019 -- Contractor}
+\ifdefined\RESUME
+\myTitle{Undergraduate Internships \& Projects}
+\fi
+\filbreak
+\resumeMiniItem{Sholari LLC -- July - September 2019 -- Contractor}%
+{Unity Game Engine \lighttt{C\#} and \lighttt{C++11} plugin development}
+\ifdefined\CV
 \begin{enumerate}
 \item Worked on a tumor growth and treatment educational tool written with
   the Unity game engine.
@@ -67,9 +82,12 @@
   tumors \& immune system responses as particle clouds, and integrated
   it with the single-threaded \lighttt{C\#} Unity Engine.
 \end{enumerate}
+\fi
 \filbreak
-\mySub{Stanford University -- June - September 2018 --
-  Undergraduate Research Assistant}
+\resumeMiniItemURL{Stanford University -- June - September 2018 -- Summer Research Assistant}%
+{https://aetherling.org}%
+{Aetherling prototyping (Haskell DSL for statically scheduled streaming hardware circuits)}
+\ifdefined\CV
 \begin{enumerate}
 \item Helped prototype Aetherling, a Haskell-embedded domain-specific
   language for designing hardware image processing pipelines with
@@ -87,11 +105,8 @@
   image.}
 \end{enumerate}
 \quad\web{https://aetherling.org} (``Type-Directed Scheduling of Streaming Accelerators'' - PLDI 2020)
-\filbreak
-
-\ifdefined\RESUME
-\myTitle{Unpaid Internships \& Projects}
 \fi
+\filbreak
 
 \resumeMiniItemURL{MediocrePy -- March - June 2017 -- Independent Project}%
 {https://github.com/akeley98/MediocrePy}%
@@ -131,14 +146,8 @@
 {Product testing and English documentation/marketing for RemixOS}
 \ifdefined\CV
 \begin{enumerate}
-\item Performed product testing for RemixOS, an Android derivative
+\item Testing, marketing, and documenting RemixOS, an Android derivative
   with a desktop-like interface.
-
-\item Edited international marketing material and wrote user
-  documentation in English.
-
-\item Collaborated with Jason Zheng and Jeff Zhao (International
-  Marketing Manager).
 \end{enumerate}
 \fi
 \filbreak
