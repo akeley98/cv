@@ -21,12 +21,7 @@
 
 \vspace{0.1mm}
 
-\ifdefined\RESUME
 \myTitle{Professional Experience}
-\fi
-\ifdefined\CV
-\myTitle{Work History}
-\fi
 
 \mySub{MIT CSAIL -- September 2024 - Present -- PhD Student}
 \begin{itemize}
@@ -69,6 +64,9 @@
 \ifdefined\RESUME
 \myTitle{Undergraduate Internships \& Projects}
 \fi
+\ifdefined\CV
+\myTitle{Undergraduate Work}
+\fi
 \filbreak
 \resumeMiniItem{Sholari LLC -- July - September 2019 -- Contractor}%
 {Unity Game Engine \lighttt{C\#} and \lighttt{C++11} plugin development}
@@ -89,22 +87,12 @@
 {Aetherling prototyping (Haskell DSL for statically scheduled streaming hardware circuits)}
 \ifdefined\CV
 \begin{itemize}
-\item Helped prototype Aetherling, a Haskell-embedded domain-specific
-  language for designing hardware image processing pipelines with
-  automatic parallelization and static scheduling\cvFootnote{i.e. not
-  using ready-valid hardware interfaces.};
-  co-authored paper with
-  \webText{https://david-durst.github.io/}{David Durst} (lead author),
-  \webText{https://graphics.stanford.edu/~kayvonf/}{Dr. Kayvon Fatahalian},
-  and \webText{https://graphics.stanford.edu/~hanrahan/}{Dr. Pat Hanrahan}.
+\item Helped prototype Aetherling (Haskell DSL for statically scheduled streaming hardware circuits).
 \item Implemented a functional simulator of an early prototype of
   Aetherling.
 \item Revised the type system to remove impediments to parallelizing
-  line buffers.\cvFootnote{A line buffer device reads in an image as a
-  stream of pixel values and outputs rectangular ``windows'' of the
-  image.}
+  line buffers.
 \end{itemize}
-\quad\web{https://aetherling.org} (``Type-Directed Scheduling of Streaming Accelerators'' - PLDI 2020)
 \fi
 \filbreak
 
@@ -119,9 +107,6 @@
 \item Designed and implemented a multithreaded C core with AVX
   vectorization, with an optional NumPy wrapper.  Decreased runtime
   (compared to the Python code replaced) from hours to milliseconds.
-\item Collaborated with
-  \webText{http://sancerre.as.arizona.edu/~caiz/Home/Welcome.html}{Dr. Zheng
-    Cai}, UC Santa Cruz Astrophysics.
 \end{itemize}
 \quad\web{https://github.com/akeley98/MediocrePy}
 \fi
@@ -132,12 +117,7 @@
 \ifdefined\CV
 \begin{itemize}
 \item Designed a small library for fitting and plotting standard
-  microlensing event light curves given discrete measurements of a
-  star's apparent magnitude (brightness) through time.
-\item Used Python, \lighttt{C++}, SciPy, and Matplotlib.
-\item Collaborated with
-  \webText{http://astro.tsinghua.edu.cn/~smao/}{Dr. Shude Mao},
-  Tsinghua Department of Astronomy.
+  microlensing event light curves.
 \end{itemize}
 \fi
 \filbreak
